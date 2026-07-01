@@ -1,0 +1,81 @@
+
+# ===============================
+# .NET / Visual Studio
+# ===============================
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.userprefs
+
+# ===============================
+# Build & Publish Output
+# ===============================
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# SQLite Databases
+# ===============================
+*.db
+*.db-shm
+*.db-wal
+
+# Optional: ignore database created under Web project
+src/**/bin/**/AppointmentBookingSystem.db
+
+# ===============================
+# Entity Framework
+# ===============================
+*.efcache
+*.efmodel
+*.efmigration
+
+# ===============================
+# Test Results
+# ===============================
+TestResults/
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ===============================
+# Environment / Secrets
+# ===============================
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+
+# ===============================
+# Rider / JetBrains
+# ===============================
+*.sln.iml
+.idea/
+
+# ===============================
+# Coverage Reports
+# ===============================
+coverage/
+*.coverage
+*.coveragexml
+``
